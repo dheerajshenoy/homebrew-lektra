@@ -3,9 +3,9 @@ class Lektra < Formula
   homepage "https://dheerajshenoy.github.io/lektra"
   # The bundled libraries (MuPDF, LuaJIT, MicroTeX, SyncTeX, tinyxml2) are git
   # submodules, which GitHub release tarballs do not contain, so fetch with git.
-  # TEMPORARY: macOS test build from a branch. Go back to tag/revision for a release.
-  url "https://github.com/dheerajshenoy/lektra.git", branch: "macos-test"
-  version "0.8.1"
+  url "https://github.com/dheerajshenoy/lektra.git",
+      tag:      "v0.8.2",
+      revision: "7fa2922798bc3a36e6b65b8bef25668ce2112fe1"
   license "AGPL-3.0-only"
   head "https://github.com/dheerajshenoy/lektra.git", branch: "main"
 
